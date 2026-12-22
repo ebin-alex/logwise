@@ -1,0 +1,25 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "logwise"
+version = "0.1.0"
+description = "Local-AI log triage for sysadmins — anomalies, root cause, fix commands. Nothing leaves the machine."
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [{ name = "Ebin Alex" }]
+keywords = ["logs", "ai", "ollama", "sysadmin", "aiops", "monitoring"]
+classifiers = [
+  "Environment :: Console",
+  "Topic :: System :: Systems Administration",
+  "Topic :: System :: Logging",
+]
+dependencies = []
+
+[project.scripts]
+logwise = "logwise.cli:main"
+
+[tool.hatch.build.targets.wheel]
+packages = ["logwise"]
